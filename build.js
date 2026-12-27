@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import {marked} from 'marked'
 fs.rmSync('dist',{force:true,recursive:true})
 fs.cpSync('public','dist',{recursive:true})
-const github='https://github.com/nanobitt693'
+const github='https://github.com/OkumuraKeita'
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const nav={'About me':'/',Product:'/works/',Link:'/link/',Blog:'/blog/'}
 function page(path,title,body){
@@ -25,7 +25,7 @@ const posts=(fs.existsSync('posts') ? fs.readdirSync('posts') : []).filter(f=>f.
  return `<a class="row" href="${url}"><time>${date}</time><strong>${title}</strong><b>→</b></a>`
 })
 page('/works/', 'Product', '<h1>Product</h1>')
-page('/link/', 'Link', `<h1>Link</h1><a href="${github}">GitHub · nanobitt693</a>`)
+page('/link/', 'Link', `<h1>Link</h1><a href="${github}">GitHub · OkumuraKeita</a>`)
 page('/blog/', 'Blog', `<h1>Blog</h1>${posts.join('')}`)
 const profile=[['所属','会津大学 コンピュータ理工学部'],['学年','学部2年（B2）'],['卒業予定','2029年3月'],['専攻','Computer Science and Engineering']]
 page('/', 'About me', `<h1>About me</h1><h2>奥村 啓太</h2>
