@@ -25,7 +25,7 @@ GitHub で Add file → Create new file を選び、例えば `posts/2027-01-10-
 
 新しいブランチにコミットし、プルリクエストを作って main にマージします。日付は表示と並べ替え用です。未来の日付でもすぐ掲載されます。公開リポジトリのため下書きも公開されます。Markdown は HTML を許可するため、外部からの変更は内容を確認してください。
 
-画像は public/images に追加し、`![説明](/images/photo.jpg)` で参照できます。プロフィールや制作物は build.js の profile、work とホーム本文で編集します。
+画像は public/images に追加し、`![説明](/images/photo.jpg)` で参照できます。プロフィールや制作物は build.js の profileと各ページの本文で編集します。
 
 ## 手元で確認する
 
